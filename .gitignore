@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.*
+!.env.example
+frontend/.env.local
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+frontend/test-results/
+frontend/playwright-report/

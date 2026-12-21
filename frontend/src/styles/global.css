@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+  --color-navy-950: #060b18;
+  --color-navy-900: #0a1124;
+  --color-navy-800: #111b33;
+  --color-navy-700: #172340;
+  --color-electric: #377cf6;
+  --color-cyan: #29d4ef;
+}
+
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #f7fbff;
+  background: #060b18;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #060b18; }
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: rgba(41, 212, 239, .28); }
+
+.glass {
+  background: linear-gradient(145deg, rgba(17, 27, 51, .88), rgba(10, 17, 36, .72));
+  border: 1px solid rgba(148, 163, 184, .14);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .22);
+  backdrop-filter: blur(18px);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(55, 124, 246, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(55, 124, 246, .055) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.animate-rise { animation: rise .55s ease-out both; }
+.animate-pulse-soft { animation: pulse-soft 3s ease-in-out infinite; }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: .55; transform: scale(1); }
+  50% { opacity: .9; transform: scale(1.06); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
